@@ -4,16 +4,41 @@
 
 # nullviper
 
-Final-year cybersecurity student in Pune. I like breaking my own access checks: AI agents, machine identities, APIs.
+I break access checks: AI agents, machine identities, APIs, supply chain.
+Every tool below runs locally, has tests and CI, and publishes its own numbers.
 
 [Portfolio](https://nullviper1.github.io/) · [X](https://x.com/nullviperad)
 
-The thing I keep coming back to: a tool says "denied". Did the database really stay untouched?
+## Flagship work
 
-## Some things I've built
+### [agent-pkg-firewall](https://github.com/nullviper1/agent-pkg-firewall) — supply chain
+A reviewer approves a dependency change, then the lockfile is regenerated. Whose approval covers the new bytes?
+One signed review, one offline install (pip, uv, npm). Ships as a GitHub Action.
+**Held-out test on real npm lock changes:** the signed digest flagged 120/120; comparing names and versions flagged 86/120. Strict install support is still narrow.
 
-- [boundary-receipts](https://github.com/nullviper1/boundary-receipts): checks what a tool says it did against what's actually in the database
-- [taskbound](https://github.com/nullviper1/taskbound): tries to stop an agent using one shipment's grant on another
-- [parcelcut](https://github.com/nullviper1/parcelcut): keeps order fields a support bot doesn't need away from it
-- [nhi-sentinel-core](https://github.com/nullviper1/nhi-sentinel-core): login for machines, where a replayed challenge gets refused
-- [agent-pkg-firewall](https://github.com/nullviper1/agent-pkg-firewall): one review covers one install, not whatever the lockfile turns into later
+### [waiver-scope](https://github.com/nullviper1/waiver-scope) — Kubernetes
+A policy exception can cover one workload before and one after a release, and not be the same one.
+Compares exact identities, not counts, and checks its matcher against Kubernetes apimachinery in Go.
+**Tested:** 12,769 generated selector checks over 47 public release artifacts.
+
+### [rag-memory-poison-guard](https://github.com/nullviper1/rag-memory-poison-guard) — AI memory
+A replaced article can live on inside a cached answer. Lineage is rechecked at read time.
+**Modeled test:** an audience-only check exposed 100/100 stale answers; lineage checks exposed 0.
+
+### [agent-delegation-attestor](https://github.com/nullviper1/agent-delegation-attestor) — agent authorization
+Approval is withdrawn while a delegated agent still holds its ticket. The check runs at the database write.
+**Synthetic policy suite:** 0/600 false allows, against 250/600 for a reuse-until-expiry gateway model.
+
+### [boundary-receipts](https://github.com/nullviper1/boundary-receipts) — verification
+A tool says "denied". This reads the database to see whether anything changed.
+
+### [pqc-crypto-radar](https://github.com/nullviper1/pqc-crypto-radar) — post-quantum migration
+Turns certificate, CBOM and TLS exports into one decision per service, with an owner and a reason.
+
+## Also
+[offset-harbor](https://github.com/nullviper1/offset-harbor) safe Kafka restart offsets ·
+[bom-parallax](https://github.com/nullviper1/bom-parallax) real vs reporting SBOM changes ·
+[parcelcut](https://github.com/nullviper1/parcelcut) limits what a support bot sees ·
+[binary-signal-triage](https://github.com/nullviper1/binary-signal-triage) local file triage ·
+[mcp-agent-sentinel-v2](https://github.com/nullviper1/mcp-agent-sentinel-v2) policy gateway for agent tool calls ·
+[all repositories](https://github.com/nullviper1?tab=repositories)
