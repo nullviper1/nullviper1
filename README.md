@@ -1,8 +1,8 @@
 <img src="./assets/banner.jpg" alt="Night view of a city from a rainy station platform" width="100%">
 
-<img align="right" width="120" height="120" alt="Adhitya Singh avatar" src="./assets/avatar.png">
+<img align="right" width="120" height="120" alt="Adhitya avatar" src="./assets/avatar.png">
 
-# Adhitya Singh
+# Adhitya
 
 **Security Engineering · AI Security · Threat Research**
 
