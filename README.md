@@ -37,6 +37,10 @@ A tool says "denied". This reads the database to see whether anything changed.
 Turns certificate, CBOM and TLS exports into one decision per service, with an owner and a reason.
 **Certificate continuity study:** exact fingerprints had zero false or missed joins; full subject matching tied in the held-out sample of 27,258 candidate pairs.
 
+## Research
+### [Bounded Evidence for LLM-Assisted Malware Triage](https://github.com/nullviper1/bounded-evidence-triage)
+An assistant that answers "routine" every time agrees with the reference rule on 99.60% of 504 files and misses both review cases. Four local models read the same report seven ways, 14,112 responses in all; none repeated the full marker. Paper, data and a one-command replay.
+
 ## Also
 [offset-harbor](https://github.com/nullviper1/offset-harbor) safe Kafka restart offsets ·
 [bom-parallax](https://github.com/nullviper1/bom-parallax) real vs reporting SBOM changes ·
