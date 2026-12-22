@@ -23,17 +23,19 @@ Compares exact identities, not counts, and checks its matcher against Kubernetes
 
 ### [rag-memory-poison-guard](https://github.com/nullviper1/rag-memory-poison-guard) — AI memory
 A replaced article can live on inside a cached answer. Lineage is rechecked at read time.
-**Modeled test:** an audience-only check exposed 100/100 stale answers; lineage checks exposed 0.
+**Modeled test:** an audience-only check exposed 100/100 stale answers; lineage checks exposed 0. Separately, the poisoning screen missed 138 of 350 contaminated retrievals in a labeled benchmark.
 
 ### [agent-delegation-attestor](https://github.com/nullviper1/agent-delegation-attestor) — agent authorization
 Approval is withdrawn while a delegated agent still holds its ticket. The check runs at the database write.
-**Synthetic policy suite:** 0/600 false allows, against 250/600 for a reuse-until-expiry gateway model.
+**Synthetic policy suite:** 0/600 false allows, against 250/600 for a reuse-until-expiry gateway model. In a modeled timing replay, 161/644 current requests needed a fresh ticket.
 
 ### [boundary-receipts](https://github.com/nullviper1/boundary-receipts) — verification
 A tool says "denied". This reads the database to see whether anything changed.
+**Regression suite:** matched all 20 authored cases; field accuracy remains unmeasured.
 
 ### [pqc-crypto-radar](https://github.com/nullviper1/pqc-crypto-radar) — post-quantum migration
 Turns certificate, CBOM and TLS exports into one decision per service, with an owner and a reason.
+**Certificate continuity study:** exact fingerprints had zero false or missed joins; full subject matching tied in the held-out sample of 27,258 candidate pairs.
 
 ## Also
 [offset-harbor](https://github.com/nullviper1/offset-harbor) safe Kafka restart offsets ·
