@@ -7,7 +7,7 @@
 I break access checks: AI agents, machine identities, APIs, supply chain.
 Every tool below runs locally, has tests and CI, and publishes its own numbers.
 
-[Portfolio](https://nullviper1.github.io/) · [X](https://x.com/nullviperad)
+**[nullviper1.github.io](https://nullviper1.github.io/)** · [X](https://x.com/nullviperad) · [SecureOps AI Studio](https://secureopsaistudio.pages.dev/) · still building
 
 ## Flagship work
 
